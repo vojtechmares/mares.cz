@@ -15,7 +15,17 @@ HTTP 200
 [Asserts]
 header "content-type" contains "image/png"
 
+GET {{base_url}}/kontakt/card.png
+HTTP 200
+[Asserts]
+header "content-type" contains "image/png"
+
 # Dynamic page OG images — English
+
+GET {{base_url}}/en/contact/card.png
+HTTP 200
+[Asserts]
+header "content-type" contains "image/png"
 
 GET {{base_url}}/en/projects/card.png
 HTTP 200
